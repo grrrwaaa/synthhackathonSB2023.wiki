@@ -1,5 +1,64 @@
 Getting all the toolchain working for talking from your computer to the Daisy Seed requires a few things installed first. Maybe you already have some of these; if so, great! 
 
-If you are on Windows:
-- Download and run the [Daisy Toolchain Installer for Windows](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-1.0.0-win64.exe). That will get the various tools like git, make, dfu-util, etc. installed that we need. (For more nitty gritty details, see [https://github.com/electro-smith/DaisyWiki/wiki/1c.-Installing-the-Toolchain-on-Windows]())
+## 1. Command Line Tools
+
+First we need a few command line tools like git, make, dfu-util etc. There's a simple installer wizard we can use to do this:
+- **Windows** [Daisy Toolchain Installer for Windows](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-1.0.0-win64.exe)
+- **Mac M1/M2** [Toolchain installer for Apple Silicon (M1/M2)](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-macos-installer-x64-0.1.3-ARM.pkg)
+- **Mac Intel** [Toolchain installer for Intel](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-macos-installer-x64-0.1.2.pkg)
+
+Download and install the [a recent version of VS Code](https://code.visualstudio.com/), if you don't already have it.
+
+## 2. Source Code
+
+There are different options here. We'll describe one for if you prefer coding in C++, another if you want to use Max/MSP gen~. You can try both if you want.
+
+### For C++ development
+
+Open Visual Studio Code window from your home Documents folder, and from there open up a Terminal. 
+(Or, open a Git for Windows terminal and type `cd '~/Documents'`
+
+Clone the Daisy Examples repo via git:
+
+`git clone --recursive https://github.com/electro-smith/DaisyExamples`
+
+It will take a few minutes. Note that we are using --recursive to get all the submodules we need. 
+
+Next navigate into the DaisyExamples folder:
+
+`cd DaisyExamples`
+
+And run a script that will build all the Daisy libraries:
+
+`./rebuild_all.sh`
+
+It will take a few minutes.
+
+### For Max/MSP gen~ development via Oopsy
+
+[Oopsy](https://github.com/electro-smith/oopsy) is a tool to quickly write audio signal algorithms in gen~ and flash them to the Daisy hardware, without writing any code. 
+
+You'll need either a fully licensed copy of Max, or a demo that hasn't expired. Note: Max for Live isn't enough. 
+
+Open Visual Studio Code window from your home Documents/Max 8/Packages folder, and from there open up a Terminal. 
+(Or, open a Git for Windows terminal and type `cd '~/Documents/Max 8/Packages'`
+
+Note, **it has to be this folder**, otherwise Max won't find the Oopsy toolchain
+
+Clone the Oopsy repo via git:
+
+`git clone --recursive https://github.com/electro-smith/oopsy.git`
+
+It will take a few minutes. Note that we are using --recursive to get all the submodules we need. 
+
+Next navigate into the DaisyExamples folder:
+
+`cd oopsy`
+
+
+(For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]())
+
+
+
+
 
