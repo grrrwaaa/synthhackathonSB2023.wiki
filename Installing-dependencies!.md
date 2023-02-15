@@ -59,7 +59,7 @@ And run a script that will build all the libraries:
 
 `./install.sh`
 
-(For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]())
+That's it! We'll review this again on the first day if you have any troubles. For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]()
 
 
 
