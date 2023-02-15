@@ -55,6 +55,9 @@ Next navigate into the DaisyExamples folder:
 
 `cd oopsy`
 
+And run a script that will build all the libraries:
+
+`./install.sh`
 
 (For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]())
 
