@@ -11,28 +11,7 @@ Download and install the [a recent version of VS Code](https://code.visualstudio
 
 ## 2. Source Code
 
-There are different options here. We'll describe one for if you prefer coding in C++, another if you want to use Max/MSP gen~. You can try both if you want.
-
-### For C++ development
-
-Open Visual Studio Code window from your home Documents folder, and from there open up a Terminal. 
-(Or, open a Git for Windows terminal and type `cd '~/Documents'`
-
-Clone the Daisy Examples repo via git:
-
-`git clone --recursive https://github.com/electro-smith/DaisyExamples`
-
-It will take a few minutes. Note that we are using --recursive to get all the submodules we need. 
-
-Next navigate into the DaisyExamples folder:
-
-`cd DaisyExamples`
-
-And run a script that will build all the Daisy libraries:
-
-`./rebuild_all.sh`
-
-It will take a few minutes.
+There are different options here. We'll describe one for if you prefer to use Max/MSP gen~, another if you prefer coding in C++ in a code editor like Visual Studio, another if you prefer to do C++ via the Arduino IDE.  You can try them all if you want.
 
 ### For Max/MSP gen~ development via Oopsy
 
@@ -61,7 +40,28 @@ And run a script that will build all the libraries:
 
 That's it! We'll review this again on the first day if you have any troubles. For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]()
 
-## For development via the Arduino IDE
+### For C++ development
+
+Open Visual Studio Code window from your home Documents folder, and from there open up a Terminal. 
+(Or, open a Git for Windows terminal and type `cd '~/Documents'`
+
+Clone the Daisy Examples repo via git:
+
+`git clone --recursive https://github.com/electro-smith/DaisyExamples`
+
+It will take a few minutes. Note that we are using --recursive to get all the submodules we need. 
+
+Next navigate into the DaisyExamples folder:
+
+`cd DaisyExamples`
+
+And run a script that will build all the Daisy libraries:
+
+`./rebuild_all.sh`
+
+It will take a few minutes.
+
+### For development via the Arduino IDE
 
 [![youtube](https://img.youtube.com/vi/VmwmEUITAQU/0.jpg)](https://youtu.be/VmwmEUITAQU)
 
