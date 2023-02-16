@@ -1,0 +1,1 @@
+[[/images/bootloader.png|Hold boot, press reset, release boot]]
