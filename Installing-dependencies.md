@@ -7,8 +7,6 @@ First we need a few command line tools like git, make, dfu-util etc. There's a s
 - **Mac M1/M2** [Toolchain installer for Apple Silicon (M1/M2)](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-macos-installer-x64-0.1.3-ARM.pkg)
 - **Mac Intel** [Toolchain installer for Intel](https://media-obsy-dev.fra1.cdn.digitaloceanspaces.com/installers/DaisyToolchain-macos-installer-x64-0.1.2.pkg)
 
-Download and install the [a recent version of VS Code](https://code.visualstudio.com/), if you don't already have it.
-
 ## 2. Source Code
 
 There are different options here. We'll describe one for if you prefer to use Max/MSP gen~, another if you prefer coding in C++ in a code editor like Visual Studio, another if you prefer to do C++ via the Arduino IDE.  You can try them all if you want.
@@ -21,10 +19,13 @@ There are different options here. We'll describe one for if you prefer to use Ma
 
 You'll need either a fully licensed copy of Max, or a demo that hasn't expired. Note: Max for Live isn't enough. 
 
-Open Visual Studio Code window from your home Documents/Max 8/Packages folder, and from there open up a Terminal. 
-(Or, open a Git for Windows terminal and type `cd '~/Documents/Max 8/Packages'`
+Open a terminal window that has git enabled. On Mac that should be any terminal, on Windows it could be the Git for Windows terminal; or on both Mac/Windows, if you have Visual Studio Code installed, open up a terminal there. 
 
-Note, **it has to be this folder**, otherwise Max won't find the Oopsy toolchain
+If you have Visual Studio Code installed: open a window from your home Documents/Max 8/Packages folder, and from there open up a Terminal view. Make sure you are in the Documents/Max 8/Packages path. 
+
+If you don't have Visual Studio Code, just open a terminal window that has git enabled. On Mac that should be any terminal, on Windows it could be the Git for Windows terminal. Type `cd '~/Documents/Max 8/Packages'` to get to the Documents/Max 8/Packages path.
+
+Note, **it has to be this Documents/Max 8/Packages folder**, otherwise Max won't find the Oopsy toolchain
 
 Clone the Oopsy repo via git:
 
@@ -43,6 +44,8 @@ And run a script that will build all the libraries:
 That's it! We'll review this again on the first day if you have any troubles. For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]()
 
 ### For C++ development
+
+Download and install the [a recent version of VS Code](https://code.visualstudio.com/), if you don't already have it.
 
 Open Visual Studio Code window from your home Documents folder, and from there open up a Terminal. 
 (Or, open a Git for Windows terminal and type `cd '~/Documents'`
