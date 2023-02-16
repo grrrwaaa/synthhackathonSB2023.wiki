@@ -19,8 +19,6 @@ There are different options here. We'll describe one for if you prefer to use Ma
 
 You'll need either a fully licensed copy of Max, or a demo that hasn't expired. Note: Max for Live isn't enough. 
 
-Open a terminal window that has git enabled. On Mac that should be any terminal, on Windows it could be the Git for Windows terminal; or on both Mac/Windows, if you have Visual Studio Code installed, open up a terminal there. 
-
 If you have Visual Studio Code installed: open a window from your home Documents/Max 8/Packages folder, and from there open up a Terminal view. Make sure you are in the Documents/Max 8/Packages path. 
 
 If you don't have Visual Studio Code, just open a terminal window that has git enabled. On Mac that should be any terminal, on Windows it could be the Git for Windows terminal. Type `cd '~/Documents/Max 8/Packages'` to get to the Documents/Max 8/Packages path.
