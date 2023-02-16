@@ -12,7 +12,11 @@
 
 [[Documentation Resources|Documentation Resources]]
 
-[DaisyDuino tips](https://docs.google.com/presentation/d/1u8tdIvEkY0vlcL49e9SjollwqMxnzVjbBimR_tXjaSI/edit?usp=sharing)
+[[Oopsy resources]] - Max/MSP gen~ for Daisy Seed
+
+[DaisyDuino resources](https://docs.google.com/presentation/d/1u8tdIvEkY0vlcL49e9SjollwqMxnzVjbBimR_tXjaSI/edit?usp=sharing)
+
+
 
 ## Day 4
 
