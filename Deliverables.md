@@ -1,5 +1,3 @@
-# Complete list of deliverables
-
 - Project name - up to 20 characters
 - One liner - up to 85 characters
 - Human centered description (not technical, but rather from user perspective) - up to 600 characters
