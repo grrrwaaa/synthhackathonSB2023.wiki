@@ -1,1 +1,5 @@
-Welcome to the synthhackathonSB2023 wiki!
+
+
+[[Installing dependencies|Installing dependencies]]
+
+[[Deliverables|Deliverables]]
