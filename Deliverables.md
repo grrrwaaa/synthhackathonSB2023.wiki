@@ -10,3 +10,5 @@
 - About video - participants explaining the project. [See example](https://youtu.be/qW2BQS_bn9I).
 - Product images
 - Behind the scenes images
+
+[Submission form is at the bottom of this page](https://www.synthux.academy/hackathon-2023)
