@@ -12,7 +12,7 @@
 
 [Daisy Wiki (Official Docs)](https://github.com/electro-smith/DaisyWiki/wiki)
 
-[DaisySP Documentation (Listed by Class)](https://electro-smith.github.io/DaisySP/annotated.html) - A C++ audio signal processing library you can use in C++ projects for the Seed. It is part of the DaisyExamples repo already. 
+[DaisySP Documentation (Listed by Class)](https://electro-smith.github.io/DaisySP/annotated.html) - A C++ audio signal processing library you can use in C++ projects for the Seed. It is part of the DaisyExamples repo already, and most of it is in DaisyDuino too.
 
 [SynthUX Community](https://www.synthux.academy/#community) - Join the Discord server for lots of useful information and to get help from many  friendly folks at various levels of experience
 
