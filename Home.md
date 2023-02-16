@@ -12,7 +12,7 @@
 
 [[Documentation Resources|Documentation Resources]]
 
-[[DaisyDuino tips]]
+[DaisyDuino tips](https://docs.google.com/presentation/d/1u8tdIvEkY0vlcL49e9SjollwqMxnzVjbBimR_tXjaSI/edit?usp=sharing)
 
 ## Day 4
 
