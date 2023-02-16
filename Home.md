@@ -12,6 +12,8 @@
 
 [[Documentation Resources|Documentation Resources]]
 
+[[DaisyDuino tips]]
+
 ## Day 4
 
 [[Deliverables|Deliverables]]
