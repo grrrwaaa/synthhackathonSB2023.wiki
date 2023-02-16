@@ -68,5 +68,40 @@ It will take a few minutes.
 
 [![youtube](https://img.youtube.com/vi/VmwmEUITAQU/0.jpg)](https://youtu.be/VmwmEUITAQU)
 
+Notes from Nick Donaldson of Infrasonic Audio:
+
+* Install [Arduino IDE](https://www.arduino.cc/en/software) (2.0+ preferred)
+* Add Arduino support for STM32 boards
+* Install DaisyDuino Library
+* Install [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)*
+* [Official Electrosmith Guide](https://github.com/electro-smith/DaisyWiki/wiki/1a.-Getting-Started-(Arduino-Edition)) - or just watch the video on the next slide
+* *This part annoyingly requires giving your name and email. The installer is also broken on macOS. To fix it:
+* Download and unzip STM32CubeProgrammer
+* Right click on SetupSTM32CubeProgrammer-2.12.0 and choose “Show Package Contents”
+* Go to Contents > MacOS and double click on SetupSTM32CubeProgrammer-2_12_0_macos
+* Open security settings and allow the program to run from an unverified developer
+
+Blink Example - Building & Flashing (1/2)
+
+* AKA “did we install our toolchain correctly”?
+* Open the Blink example
+* File > Examples -> 01.Basics > Blink
+* Select the correct board (Generic STM32H7 Series)
+* Tools > Board > STM32 MCU Based Boards > Generic STM32H7 Series
+* Select the correct “part number”
+* Tools > Board part number > Daisy Seed
+* Choose DFU (Direct Firmware Upload) upload method
+* This is how we flash programs to the Seed over the USB connection
+* Tools > Upload method > STM32CubeProgrammer (DFU)
+* Other options can remain at defaults
+* On the Seed, hold the “BOOT” button and press and release “RESET” to put the Seed into bootloader mode (ready to flash new program)
+* Yes, you have to do this every time for DFU flashing
+* Click on the “Upload” button (circular button with right arrow) in the Arduino IDE
+* Wait awhile for it to compile and flash…
+* If all goes well, a red LED on the Seed should start blinking
+* Common Problems
+* Forgot to put the Seed into bootloader mode
+* Didn’t choose the correct board or upload mode in the Arduino configuration
+
 
 
