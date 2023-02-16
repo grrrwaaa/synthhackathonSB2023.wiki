@@ -17,6 +17,8 @@ There are different options here. We'll describe one for if you prefer to use Ma
 
 [Oopsy](https://github.com/electro-smith/oopsy) is a tool to quickly write audio signal algorithms in gen~ and flash them to the Daisy hardware, without writing any code. 
 
+[![Oopsy on Youtube](https://img.youtube.com/vi/fbd1CASqUmI/0.jpg)](https://www.youtube.com/playlist?list=PLZbxc8QYjD1eJHJEjzDkNB_zshbnVN6CH)
+
 You'll need either a fully licensed copy of Max, or a demo that hasn't expired. Note: Max for Live isn't enough. 
 
 Open Visual Studio Code window from your home Documents/Max 8/Packages folder, and from there open up a Terminal. 
