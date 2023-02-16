@@ -10,6 +10,8 @@
 
 [[Flashing the Seed|Flashing the Seed]]
 
+[[Circuit essentials]]
+
 [[Documentation Resources|Documentation Resources]]
 
 [[Oopsy resources]] - Max/MSP gen~ for Daisy Seed
