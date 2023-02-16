@@ -1,9 +1,13 @@
+[Welcome](https://github.com/grrrwaaa/synthhackathonSB2023)
 
+[Day 1 Slides](https://docs.google.com/presentation/d/18z9d-ylHhLa2bKouFEdfGGyvmBfPA-BPLJsEKsnIXKs/edit?usp=sharing)
 
 [[Installing dependencies|Installing dependencies]]
 
 [[Creating a project|Creating a project]]
 
 [[Flashing the Seed|Flashing the Seed]]
+
+[[Documentation Resources|Documentation Resources]]
 
 [[Deliverables|Deliverables]]
