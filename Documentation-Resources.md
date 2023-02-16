@@ -9,3 +9,11 @@
 [More examples for the Daisy Seed](https://github.com/electro-smith/DaisyExamples/tree/master/seed) 
 
 [Hardware documentation & schematics for various products using the Daisy Seed (Pod, Petal, Patch, etc.)](https://github.com/electro-smith/Hardware) -- could be good info to draw from if you aim at guitar pedal (Petal), Eurorack module (Patch), standalone (Field / Pod), etc. 
+
+[Daisy Wiki (Official Docs)](https://github.com/electro-smith/DaisyWiki/wiki)
+
+[DaisySP Documentation (Listed by Class)](https://electro-smith.github.io/DaisySP/annotated.html) - A C++ audio signal processing library you can use in C++ projects for the Seed. It is part of the DaisyExamples repo already. 
+
+[SynthUX Community](https://www.synthux.academy/#community) - Join the Discord server for lots of useful information and to get help from many  friendly folks at various levels of experience
+
+[Official Daisy Discord](https://discord.gg/hNqKBtmTY6) - another great community resource for learning Daisy
