@@ -61,7 +61,9 @@ And run a script that will build all the libraries:
 
 That's it! We'll review this again on the first day if you have any troubles. For more nitty gritty details see [https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment]()
 
+## For development via the Arduino IDE
 
+[![youtube](https://img.youtube.com/vi/VmwmEUITAQU/0.jpg)](https://youtu.be/VmwmEUITAQU)
 
 
 
