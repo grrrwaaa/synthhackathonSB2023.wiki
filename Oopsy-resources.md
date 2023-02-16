@@ -14,9 +14,23 @@ Here is a minimal starting point:
 }
 ```
 
-For `name` you can call it anything you like. This will be the name of the firmware file generated. 
+- `name` you can call it anything you like. This will be the name of the firmware file generated. 
+- `som` leave it as `seed` -- this defines what Daisy microcontroller type we are flashing onto.
+- `components` is where to define what circuit components are connected to the Seed, and where, and how we can access them from gen~:
 
-For `som` leave it as `seed` -- this defines what Daisy microcontroller type we are flashing onto.
+Component | Pin description | Notes
+-- | -- | --
+Switch | Single pin | A momentary or toggle switch with an internal pullup
+Switch3 | {"a": (pin), "b": (pin)} | A SP3T switch with the outer terminals connected to "a" and "b"
+Encoder | {"a": (pin), "b": (pin), "click": (pin)} | A rotary encoder with a momentary pushbutton shaft
+GateIn | Single pin | A GPIO serving as a gate input
+AnalogControl | Single pin | Any analog input -- CV, potentiometer, or otherwise. Ensure the pin is a valid analog input!
+Led | Single pin | An LED (or PWM output)
+RgbLed | {"r": (pin), "g": (pin), "b": (pin)} | An RGB LED
+GateOut | Single pin | A GPIO serving as a gate output
+CVOuts | Single pin | One of two DAC outputs on the Daisy
+
+Note that these names are case sensitive.
 
 In `defines` we can set any C++ `#define` values we want. There are a handful available:
 
