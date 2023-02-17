@@ -5,6 +5,8 @@ If they’re not connected together your circuit will not work.
 
 Usually you will want to connect AGND and DGND to a common ground path on your breadboard or circuit. 
 
+![Daisy Seed pinout](https://images.squarespace-cdn.com/content/v1/58d03fdc1b10e3bf442567b8/1638921637961-UEMNQ2S8CS4V1M040IVQ/Daisy_Seed_pinout.png?format=750w)
+
 ## Audio input / output
 
 For audio jacks, connect the ground (shield) of the jack to the common AGND/DGND ground. 
