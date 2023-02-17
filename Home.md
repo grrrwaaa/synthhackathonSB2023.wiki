@@ -1,3 +1,7 @@
+WIFI: Studio F / CafeMatte
+
+[zoom](https://yorku.zoom.us/j/91954692940)
+
 [Welcome](https://github.com/grrrwaaa/synthhackathonSB2023)
 
 [Day 1 Slides](https://docs.google.com/presentation/d/18z9d-ylHhLa2bKouFEdfGGyvmBfPA-BPLJsEKsnIXKs/edit?usp=sharing)
