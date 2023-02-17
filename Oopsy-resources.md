@@ -127,12 +127,37 @@ For example, the following JSON configures a seed breadboard with a variety of d
 
 The "aliases" field allows you to provide alternate names for a component. So for example, if you created the aliases below, you could get the value of the component called "knob1" using a `[param pot1]` or `[param pot]` object in gen~:
 
+```json
 "aliases": {
     "pot": "knob1",
     "pot1": "knob1"
 }
+```
 
-### MIDI 
+## Patching in gen~ 
+
+### Getting inputs & outputs
+
+To get the stereo audio inputs, use `[in 1]` and `[in 2]` objects. The range is -1 to +1. The sample rate is defined in the [oopsy] object.
+
+To set the stereo audio outputs, use `[out 1]` and `[out 2]` objects. The range is -1 to +1. The sample rate is defined in the [oopsy] object.
+
+To access any of the GPIO components, use `param` objects with names that correspond to the control's name. Make sure to add @min and @max values to define the maximum range that this param object can output. E.g. `[param knob @min 0 @max 10]` maps to whatever "knob" is in the JSON configuration (in components or aliases) and the voltage will be mapped to a range of 0 to 10 within the gen~ patcher.  
+
+Most components will update at block rate, though AnalogControl and CVOuts may be slightly slower. The default block size is 48 samples (1ms at 48kHz sample rate), but you can change this via the [oopsy] object interface.
+
+For component outputs, you will need to create a named `out` object with a unique index. For example, `[out 3 led1]` will output to whichever GPIO pin is mapped to "led1" in the JSON file. Just make sure you don't use [out 3] for anything else!
+
+### Tips
+
+- Digital outs will be high if the gen~ signal is greater than zero. Digital outs shorter than one block size might be missed, but example subpatchers are included for automatically extending triggers so that this doesn't happen.
+
+- AnalogControl inputs will probably want some smoothing or filtering to eliminate noise/stepping etc. -- some example subpatchers are included for this purpose.
+
+- Voltage events shorter than the block rate might be missed by GPIO inputs. Aim to design your circuits such that such tiny triggers are not generated. 
+
+
+## MIDI 
 
 In `defines` we can add any C++ `#define` values we want. Two in particular can be used to add MIDI input/output handling:
 
@@ -140,6 +165,9 @@ In `defines` we can add any C++ `#define` values we want. Two in particular can 
 - `"OOPSY_TARGET_HAS_MIDI_OUTPUT": 1` will configure the USART 1 pins for use as a MIDI port to handle MIDI output signals. 
 
 Both MIDI input and output can be supported at once. They use the This USART 1 on pins 13 and 14 of the Daisy Seed.
+
+For how to use MIDI in the gen~ patcher see the [MIDI input](https://github.com/electro-smith/oopsy/wiki/MIDI-Input) and [MIDI output](https://github.com/electro-smith/oopsy/wiki/MIDI-output) wiki pages.
+
 
 ## Other Resources
 
