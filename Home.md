@@ -1,10 +1,17 @@
 [Welcome](https://github.com/grrrwaaa/synthhackathonSB2023)
 
-## Day 1
-
-[Slides](https://docs.google.com/presentation/d/18z9d-ylHhLa2bKouFEdfGGyvmBfPA-BPLJsEKsnIXKs/edit?usp=sharing)
+[Day 1 Slides](https://docs.google.com/presentation/d/18z9d-ylHhLa2bKouFEdfGGyvmBfPA-BPLJsEKsnIXKs/edit?usp=sharing)
 
 [[Installing dependencies|Installing dependencies]]
+
+For your project, you'll need to 
+- determine what sensor etc. components you will use
+- determine what audio algorithms you will use
+- design a circuit (e.g. on a breadboard) that connects the components to the Seed's pins
+- configure a project (in Max, C++ or Arduino) that maps the pins accordingly
+- write the audio processing algorithms (in Max or C++)
+- flash the firmware to the Seed
+- test, redesign, refine, repeat... :-)
 
 [[Creating a project|Creating a project]]
 
@@ -18,6 +25,4 @@
 
 [[Documentation Resources|Documentation Resources]]
 
-## Day 4
-
-[[Deliverables|Deliverables]]
+[[Deliverables|Day 4 Deliverables]]
