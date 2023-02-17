@@ -2,7 +2,7 @@
 
 To flash firmware to the Seed we need to create a JSON configuration file. Oopsy comes with configuration files for existing hardware, such as Daisy Pod, Noise Engineering Versio modules, etc., but for a custom seed project we need to make our own. 
 
-It could be a good idea to store this JSON file in the same folder as your patcher. The path to this JSON file can be configured in the [oopsy] patcher using either the "browse" button, by sending the "target path_to_your_json" message to it, or including it in the [oopsy] patcher arguments.
+It could be a good idea to store this JSON file in the same folder as your patcher. The path to this JSON file can be configured in the `[oopsy]` patcher using either the "browse" button, by sending the `target path_to_your_json` message to it, or including it in the `[oopsy]` patcher arguments.
 
 Here is a minimal starting point:
 
@@ -41,7 +41,7 @@ For example, here's adding a single potentiometer to pin 21, and calling it "kno
 }
 ```
 
-With that definition, any [param knob] object in the gen~ patcher will output the value of a potentiometer (or any other variable voltage) connected to the Daisy GPIO pin 21. 
+With that definition, any `[param knob]` object in the gen~ patcher will output the value of a potentiometer (or any other variable voltage) connected to the Daisy GPIO pin 21. 
 
 Here are the available input component types:
 
