@@ -134,7 +134,7 @@ The "aliases" field allows you to provide alternate names for a component. So fo
 }
 ```
 
-## Patching in gen~ 
+## Patching for Oopsy
 
 ### Getting inputs & outputs
 
