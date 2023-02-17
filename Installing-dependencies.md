@@ -27,9 +27,11 @@ Note, **it has to be this Documents/Max 8/Packages folder**, otherwise Max won't
 
 Clone the Oopsy repo via git:
 
-`git clone --recursive https://github.com/electro-smith/oopsy.git`
+`git clone -branch bootloader-additions --recursive https://github.com/electro-smith/oopsy.git`
 
 It will take a few minutes. Note that we are using --recursive to get all the submodules we need. 
+
+We are using the branch "bootloader-additions" which has better support for custom Seed boards.
 
 Next navigate into the DaisyExamples folder:
 
