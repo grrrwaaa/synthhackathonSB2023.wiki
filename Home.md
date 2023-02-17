@@ -25,4 +25,4 @@ For your project, you'll need to
 
 [[Documentation Resources|Documentation Resources]]
 
-[[Deliverables|Day 4 Deliverables]]
+[[Day 4 Deliverables|Deliverables]]
