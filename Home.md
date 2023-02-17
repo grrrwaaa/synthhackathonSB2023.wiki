@@ -10,15 +10,13 @@
 
 [[Flashing the Seed|Flashing the Seed]]
 
-[[Circuit essentials]]
-
-[[Documentation Resources|Documentation Resources]]
-
 [[Oopsy resources]] - Max/MSP gen~ for Daisy Seed
 
 [DaisyDuino resources](https://docs.google.com/presentation/d/1u8tdIvEkY0vlcL49e9SjollwqMxnzVjbBimR_tXjaSI/edit?usp=sharing)
 
+[[Circuit essentials]]
 
+[[Documentation Resources|Documentation Resources]]
 
 ## Day 4
 
