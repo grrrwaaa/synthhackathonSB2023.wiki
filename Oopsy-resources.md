@@ -168,6 +168,55 @@ Both MIDI input and output can be supported at once. They use the This USART 1 o
 
 For how to use MIDI in the gen~ patcher see the [MIDI input](https://github.com/electro-smith/oopsy/wiki/MIDI-Input) and [MIDI output](https://github.com/electro-smith/oopsy/wiki/MIDI-output) wiki pages.
 
+## Sending data from Arduino or ESP32 to Daisy via MIDI:
+
+1) In arduino IDE, Sketch > Include Library > Library Manager: Add "MIDI Library" by Francois Best
+
+2) Example sketch -- outputs a random value on CC 42 every 250ms:
+
+```C
+#include <MIDI.h>
+MIDI_CREATE_DEFAULT_INSTANCE();
+
+void setup() {
+    MIDI.begin(MIDI_CHANNEL_OMNI);
+}
+
+void loop() {
+    int ccval = random(127);
+    MIDI.sendControlChange(42, ccval, 10);
+    delay(250);
+}
+```
+
+You can add as many CC parameters as you want. You can also send a lot faster than this. You need to Delay at least 4ms for each message sent, e.g. if you send 4 messages, use Delay(16). 
+
+3) Breadboard:
+
+Connect the Tx (UART Tx / Serial Tx) pin of the Aduino/ESP32 to pin 15 (USART Rx) on the Daisy
+Also bridge the ground connections for both microcontrollers
+
+4) Oopsy JSON:
+
+Add MIDI input to the "defines" section, e.g.:
+
+```json
+{
+    "name":"myseedproject",
+    "som": "seed",
+    "defines": {
+        "OOPSY_TARGET_HAS_MIDI_INPUT": 1
+    },
+    "components": {},
+    "aliases": {}
+}
+```
+
+5) gen~ patch:
+
+Add a `[param midi_cc42 @min 0 @max 127]` object to receive the MIDI data.
+
+Use as many param midi_ccXX inputs as you are sending from the arduino. 
 
 ## Other Resources
 
