@@ -40,6 +40,9 @@ Day 4
 - **Record everything!** (your project might only work perfectly for 20 seconds -- better get that on film!)
 - If your project isn't working 100% it's OK to fake it a bit! 
 - At some point we want each team to show their project to everyone. A good chance to get some feedback, but also *more footage* of people playing with it.
-- We have a PA if you want to perform! 
+- We have a PA if you want to perform! \
+
+
+[https://www.synthux.academy/hackathon-2023 ]()
 
 [[Day 4 Deliverables|Deliverables]]
